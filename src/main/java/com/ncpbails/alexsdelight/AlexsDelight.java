@@ -25,9 +25,7 @@ public class AlexsDelight
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event)
-    {
-        LOGGER.info("Alex's Delight is starting...");
-    }
+    {}
 
 
 }
