@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "alexsdelight:raw_bison"
+  },
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:cooked_bison"
+  }
+}

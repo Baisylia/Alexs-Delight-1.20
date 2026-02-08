@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "alexsdelight:bison_mince"
+  },
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:bison_patty"
+  }
+}

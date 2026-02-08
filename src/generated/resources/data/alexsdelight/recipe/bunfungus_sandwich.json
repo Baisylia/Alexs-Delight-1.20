@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexsdelight:cooked_bunfungus"
+    },
+    {
+      "item": "farmersdelight:red_mushroom_colony"
+    },
+    {
+      "item": "farmersdelight:red_mushroom_colony"
+    },
+    {
+      "tag": "c:foods/bread"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:bunfungus_sandwich"
+  }
+}
