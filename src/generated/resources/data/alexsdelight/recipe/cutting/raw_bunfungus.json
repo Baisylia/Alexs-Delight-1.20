@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "alexsdelight:raw_bunfungus"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "alexsdelight:raw_bunfungus_drumstick"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

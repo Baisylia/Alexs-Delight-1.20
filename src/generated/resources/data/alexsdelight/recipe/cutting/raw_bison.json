@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "alexsdelight:raw_bison"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 2,
+        "id": "alexsdelight:bison_mince"
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

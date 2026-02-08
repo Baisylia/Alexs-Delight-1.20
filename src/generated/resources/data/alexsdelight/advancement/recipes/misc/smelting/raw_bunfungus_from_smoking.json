@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_bunfungus": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alexsdelight:raw_bunfungus"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "alexsdelight:smelting/raw_bunfungus_from_smoking"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_bunfungus"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alexsdelight:smelting/raw_bunfungus_from_smoking"
+    ]
+  }
+}

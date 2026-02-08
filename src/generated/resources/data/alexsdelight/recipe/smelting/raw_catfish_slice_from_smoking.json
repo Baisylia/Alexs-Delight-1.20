@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "alexsdelight:raw_catfish_slice"
+  },
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:cooked_catfish_slice"
+  }
+}

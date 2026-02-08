@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "alexsdelight:loose_moose_rib"
+  },
+  "result": {
+    "count": 1,
+    "id": "alexsdelight:cooked_loose_moose_rib"
+  }
+}

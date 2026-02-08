@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_bunfungus_drumstick": {
+      "conditions": {
+        "items": [
+          {
+            "items": "alexsdelight:raw_bunfungus_drumstick"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "alexsdelight:smelting/raw_bunfungus_drumstick_from_campfire"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_raw_bunfungus_drumstick"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "alexsdelight:smelting/raw_bunfungus_drumstick_from_campfire"
+    ]
+  }
+}

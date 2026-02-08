@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/bread"
+    },
+    {
+      "tag": "alexsdelight:cooked_kangaroo"
+    },
+    {
+      "tag": "alexsdelight:cooked_kangaroo"
+    },
+    {
+      "tag": "c:foods/leafy_green"
+    },
+    {
+      "tag": "c:crops/carrot"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "alexsmobs:kangaroo_burger"
+  }
+}
